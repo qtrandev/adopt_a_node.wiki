@@ -19,12 +19,16 @@
 * npm install -g bower
 
 **7. Download the Github repository to a folder on your computer**
-* GitHub for Windows can be used
-* Eclipse has a built-in Egit plugin that can be used - Import/Git/Projects from Git
+* [GitHub for Windows](https://windows.github.com/) can be used
+* [Eclipse](http://www.eclipse.org/downloads/) has a built-in Egit plugin that can be used - Import/Git/Projects from Git
 
 **8. Go to the project root directory**
 * cd C:\x\x\adopt_a_node
 
 **9. Run grunt**
 * grunt
+* More likely, you have to use "grunt --force"
+* This make take some time as packages download
 
+**10. Open a web browser and point to [127.0.0.1:3000](127.0.0.1:3000)**
+* If you have an error, check that MongoDB is running

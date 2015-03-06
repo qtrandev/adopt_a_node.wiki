@@ -9,4 +9,20 @@
 **3. Install [Git](http://git-scm.com/downloads) if you don't already have it**
 * You should install with the recommended options, which will set the PATH environment variable (usually middle option)
 
+**4. Open a Windows command prompt and install grunt**
+* npm install -g grunt-cli
+
+**5. Install the MEAN CLI**
+* npm install -g mean-cli
+
+**6. Install bower**
+* npm install -g bower
+
+**7. Download the Github repository to a folder on your computer**
+
+**8. Go to the project root directory**
+* cd C:\x\x\adopt_a_node
+
+**9. Run grunt**
+* grunt
 

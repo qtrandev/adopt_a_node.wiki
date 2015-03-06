@@ -1,0 +1,6 @@
+# Adopt-A-Node Project
+
+* Project started by Code For Charlotte
+* Additional support from Code For Fort Lauderdale
+* Uses the MEAN Stack as a template
+* First commit of project code started on Nov 15, 2014 so MEAN Stack commits before that can be ignored

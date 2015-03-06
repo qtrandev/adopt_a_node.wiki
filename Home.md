@@ -7,6 +7,14 @@
 
 # Similar Projects
 
+##### Charlotte Adopt-A-Street
+* http://aacs.charmeck.org
+* Project goal is to replace this website
+
 ##### Adopt-A-Hydrant
 * http://adopt-a-hydrant.herokuapp.com
 * https://github.com/codeforamerica/adopt-a-hydrant
+
+##### Transit Mix
+* http://www.transitmix.net
+* https://github.com/tiffani/transit-mix

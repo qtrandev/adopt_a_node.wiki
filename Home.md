@@ -19,5 +19,8 @@
 * http://www.transitmix.net
 * https://github.com/tiffani/transit-mix
 
+##### Fort Lauderdale Adopt-A-Street Program
+* http://www.fortlauderdale.gov/departments/city-manager-s-office/office-of-neighbor-support-/adopt-a-street-program
+
 # Discussions
 * Project plan - http://forum.codeforcharlotte.org/t/project-adopt-a-thing/212/6

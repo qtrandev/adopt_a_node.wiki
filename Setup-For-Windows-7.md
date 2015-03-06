@@ -19,7 +19,7 @@
 * npm install -g bower
 
 **7. Download the Github repository to a folder on your computer**
-* GitHub for Windows
+* GitHub for Windows can be used
 * Eclipse has a built-in Egit plugin that can be used - Import/Git/Projects from Git
 
 **8. Go to the project root directory**

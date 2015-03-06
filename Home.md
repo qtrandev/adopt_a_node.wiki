@@ -25,3 +25,4 @@
 
 # Discussions
 * Project plan - http://forum.codeforcharlotte.org/t/project-adopt-a-thing/212/6
+* Task board on waffle.io - https://waffle.io/codeforcharlotte/adopt_a_node

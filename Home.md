@@ -18,3 +18,6 @@
 ##### Transit Mix
 * http://www.transitmix.net
 * https://github.com/tiffani/transit-mix
+
+# Discussions
+* Project plan - http://forum.codeforcharlotte.org/t/project-adopt-a-thing/212/6

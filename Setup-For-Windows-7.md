@@ -27,7 +27,7 @@
 
 **9. Run grunt**
 * grunt
-* More likely, you have to use "grunt --force"
+* More likely, you'll have to use "grunt --force"
 * This make take some time as packages download
 
 **10. Open a web browser and point to [127.0.0.1:3000](127.0.0.1:3000)**

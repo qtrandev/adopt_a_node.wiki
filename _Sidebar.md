@@ -1,8 +1,5 @@
-##### [Home] (.)
-* [Similar Projects](#similar-projects)
-* [Discussions](#discussions)
-
 #### Contents
+* [Home] (.)
 * [References](./References)
 * [Requirements](./Requirements)
 * [Setup For Windows 7](./Setup-For-Windows-7)

@@ -3,3 +3,4 @@
 1. Adoptions package is missing Edit functionality
 1. Adoptions package still shows title and content fields from MEAN articles example
 1. Edit and Delete buttons not showing at all in Firefox
+1. Sometimes cannot add a new Adoption

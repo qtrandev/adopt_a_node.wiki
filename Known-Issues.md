@@ -1,0 +1,1 @@
+1. CSS resources for tailcoat font missing in \packages\theme\public\assets\css\city_of_charlotte.css

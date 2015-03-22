@@ -3,6 +3,7 @@
 * Project started by [Code For Charlotte](https://github.com/CodeForCharlotte)
 * Additional support from [Code For Fort Lauderdale](https://github.com/CodeForFtL)
 * Uses the [MEAN Stack](https://github.com/linnovate/mean) as a template
+* See http://qtrandev.com/node for progress screenshots
 * First commit of project code started on Nov 15, 2014 so MEAN Stack commits before that can be ignored
 
 # Similar Projects

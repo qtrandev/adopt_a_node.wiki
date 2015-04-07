@@ -3,6 +3,7 @@
 * [References](./References)
 * [Requirements](./Requirements)
 * [Setup For Windows 7](./Setup-For-Windows-7)
+* [City of Fort Lauderdale Requirements](./City-of-Fort-Lauderdale-Requirements)
 
 #### Links
 * [Code For Charlotte](https://github.com/CodeForCharlotte)

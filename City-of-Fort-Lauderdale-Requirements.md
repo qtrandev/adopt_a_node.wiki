@@ -4,6 +4,7 @@ Please add them here.
 ## Features
 * Feature 1
 * Feature 2
+
 ## Low-hanging fruits
 * Map of adoptable and adopted roads
 * Add way to submit cleanup report online
